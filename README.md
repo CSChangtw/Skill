@@ -19,7 +19,8 @@ CSChangtw 的 AI 技能集。每個資料夾是一個技能（`SKILL.md` 加上�
 | `scripts/scaffold_agent.py` | 依規格檔產生外掛骨架：三個平台的設定檔、總控與各階段技能、檢查腳本、網頁版打包程式、MIT 授權 |
 | `scripts/lint_skills.py` | 檢查技能檔的章節、引用檔案、表情符號與待填處 |
 | `scripts/new_doc.py` | 產生使用說明書或技術報告的原始檔骨架（自適應版面、浮標與左側目錄、base64 圖片、四種文字配色、頁首字樣已內建） |
-| `scripts/check_doc.js` | 以五種螢幕寬度檢查文件版面與體例（需要 Node.js 與 Playwright） |
+| `scripts/check_doc.js` | 以五種螢幕寬度檢查文件版面與體例，並檢查分頁圖標與分享預覽（需要 Node.js 與 Playwright） |
+| `scripts/share_card.js` | 產生分享預覽圖：網頁用 1200×630、GitHub repo 用 1280×640 |
 
 規格檔範例：`agent-designer/assets/agent.example.json`。
 
